@@ -1,1 +1,1 @@
-Web Development Project(Northeastern University)
+Web Development Coursework(Northeastern University)
