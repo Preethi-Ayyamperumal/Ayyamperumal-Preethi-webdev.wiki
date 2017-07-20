@@ -100,4 +100,4 @@ using MEAN stack and by incorporating some of the best practices by modularizing
 
 # API
         * User Authentication (Google Web Authentication API)
-        * Site Search
+        * Site Search (Google Custom Search)
