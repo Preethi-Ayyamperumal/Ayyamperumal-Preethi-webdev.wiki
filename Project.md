@@ -22,7 +22,7 @@ Grocery E-Store is an online platform for grocery shopping. It provides differen
               * Customers public information like shopping history 
 
 ### Admin
-     This portal will provide the owner with capability for
+     This portal will provide the administrator with capability for
              * Logging in 
              * List, create, remove and update customers and managers
              * List, create, remove and update products and orders
