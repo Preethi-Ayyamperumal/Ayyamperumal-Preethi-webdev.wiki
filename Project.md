@@ -9,9 +9,8 @@ Grocery E-Store is an online platform for grocery shopping. It provides differen
               * Buying with credit cards
               * Placing/Cancelling orders
               * Pickup or delivery
-              * Membership
               * Providing and viewing product ratings and reviews
-              * Creating and saving grocery lists/orders 
+              * Creating and saving grocery Wishlists/orders 
               * Following other users for their product ratings and reviews
 ### Managers
      This portal will provide store managers with capability for
@@ -46,13 +45,56 @@ MongoDB, Web APIs for logging in, cart functionality etc, HTML, CSS, AngularJs f
 for server side scripting. This solution will be scalable because of the underlying MVC architecture which is driven by
 using MEAN stack and by incorporating some of the best practices by modularizing the code.
 
-Describe at least 3 potential domain objects
-Products
-Grocery List
-8.	Describe at least 3 potential human users for your domain
-9.	For each human user, list at least 3 goals the user could accomplish using your Website
-10.	For each human user, list at least 2 relations with other users
-11.	For each human user, list at least 2 relations with domain objects
-12.	For each domain object, list at least 2 relations with other domain objects
+### Potential domain objects
+         * Products
+         * Grocery List
+         * Categories
+         
+### Potential human users
+         * Customers
+         * Managers
+
+## Goals
+### Customers
+        * Searching products 
+        * Buying with credit cards
+        * Placing/Cancelling orders
+### Managers
+        * Checking product availability(quantity)
+        * Altering product prices 
+        * Customers public information like shopping history 
+
+
+## User to User Relationships
+### Customers
+        * A Customer can follow other customers
+        * A Customer can message managers
+### Managers
+        * A Manager can message customers
+        * A Manager can block/unblock customers
+
+## User to Domain Relationships
+### Customers
+        * A Customer can create and save Orders containing products
+        * A Customer can write reviews to a product
+### Managers
+        * A Manager can subscribe to products for answering customer queries
+        * A Manager can fulfill or cancel orders placed by customers
+
+## Domain to Domain Relationships
+### Product
+        * A Product is part of many Orders
+        * A Product can have multiple reviews
+
+### Orders
+        * An Order can have many products
+        * An Order can be part of customers Wishlists
+
+### Review
+        * A review is tied to a product
+
+### Wishlists
+        * A Wishlist can have multiple orders
+        * A Wishlist can have multiple products
 
 
