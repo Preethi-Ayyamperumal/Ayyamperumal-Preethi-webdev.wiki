@@ -1,4 +1,4 @@
-````````# Grocery E-Store
+# Grocery E-Store
 Grocery E-Store is an online platform for grocery shopping. It provides different interfaces to the administrator, customers, and managers of the grocery store. 
 ## E-Store Features 
 ### Customers
