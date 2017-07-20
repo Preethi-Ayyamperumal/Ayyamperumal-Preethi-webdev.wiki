@@ -34,7 +34,9 @@ Grocery E-Store is an online platform for grocery shopping. It provides differen
               * Viewing product ratings and reviews
      
 # Problem Statement
-     This web application should enable the operations of the grocery shopping store online. There are four different user types for this web application.  User types are Customers, Managers, Administrator and Anonymous Customers.Functionalities and Privileges should be given based on the user roles. 
+     This web application should enable the operations of the grocery shopping store online.  
+There are four different user types for this web application.  User types are Customers, Managers,
+Administrator and Anonymous Customers.Functionalities and Privileges should be given based on the user roles. 
 
 # Proposed Solution
     The stated problem can be solved by using MEAN Stack elements.Those are defining and implementing a data model using
