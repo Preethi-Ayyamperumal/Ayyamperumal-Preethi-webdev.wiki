@@ -98,3 +98,6 @@ using MEAN stack and by incorporating some of the best practices by modularizing
         * A Wishlist can have multiple products
 
 
+# API
+        * User Authentication
+        * Site Search
