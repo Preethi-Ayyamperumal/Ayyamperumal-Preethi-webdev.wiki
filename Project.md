@@ -99,5 +99,5 @@ using MEAN stack and by incorporating some of the best practices by modularizing
 
 
 # API
-        * User Authentication
+        * User Authentication (Google Web Authentication API)
         * Site Search
