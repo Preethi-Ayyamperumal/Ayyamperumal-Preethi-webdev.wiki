@@ -7,10 +7,11 @@ Grocery E-Store is an online platform for grocery shopping. It provides differen
               * Logging in
               * Searching products 
               * Buying with credit cards
+              * Placing/Cancelling orders
               * Pickup or delivery
               * Membership
               * Providing and viewing product ratings and reviews
-              * Creating and saving grocery lists 
+              * Creating and saving grocery lists/orders 
               * Following other users for their product ratings and reviews
 ### Managers
      This portal will provide store managers with capability for
