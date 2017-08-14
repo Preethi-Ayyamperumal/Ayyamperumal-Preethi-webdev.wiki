@@ -2,6 +2,16 @@
 1) Existing Admin User [ login using "admin/admin" ]
 2) Admin can create Managers/Customers [ login->home page->click Admin link -> able to CRUD on Managers,Customers and products) ]
 3) Existing Manager or created by above admin user can log in.and can traverse to[ login->home page->click Manager link -> able to CRUD on Customers,products) ]
+4) Manager/Admin can CRUD Customers
+5) A manager can block/unblock existing customers to log in.
+6) An anonymous user can search and view products. trying to add review/cart will redirect user to login page.
+7) A customer can search, view products. 
+8) A Customer can add products to wishlist, cart, checkout and place order.
+9) A customer can CRUD products in wishlist, reviews given by oneself
+10) A customer can send message to managers regarding a query  with any services and any/all of the managers can see and reply to the customers message
+11) A customer can see other customers limited profile with their name and their reviews.
+12) A customer can have default and secondary addresses and payment information 
+13) Products can be searched by names in a search box or using categories and subcategories
 
 ### Testing User To User Relationship(one of the Use cases) Following other users
 1. register user1 and user2.
