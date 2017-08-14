@@ -13,7 +13,8 @@
 12) A customer can have default and secondary addresses and payment information 
 13) Products can be searched by names in a search box or using categories and subcategories
 
-### Testing User To User Relationship(one of the Use cases) Following other users
+### Testing User To User Relationship(one of the Use cases) 
+#### Following other users
 1. register user1 and user2.
 2. login as user1, Click Profile link on Home
 3. Click Following, following page will load
